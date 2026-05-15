@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nafees Ahmad | Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Nafees Ahmad, Web Developer building modern, scalable, and user-friendly web applications.">
+
+    <!-- Google Fonts: Outfit for main text, Fira Code for techy elements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements for Modern Look -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-code">&lt;</span>Nafees<span class="logo-code">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <button class="close-menu-btn"><i class="fas fa-times"></i></button>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal fade-up">
+                <p class="greeting">Hi there, I'm</p>
+                <h1 class="name">Nafees Ahmad</h1>
+                <h2 class="title">I'm a <span class="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="subtitle">Building modern, scalable, and user-friendly web applications.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-outline">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-image reveal fade-left">
+                <div class="img-wrapper">
+                    <img src="naf.jpeg" alt="Nafees Ahmad" class="hero-profile-img">
+                </div>
+                <div class="floating-badge badge-1"><i class="fab fa-react"></i></div>
+                <div class="floating-badge badge-2"><i class="fab fa-node-js"></i></div>
+                <div class="floating-badge badge-3"><i class="fab fa-js"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-container">
+                <div class="about-img reveal fade-right">
+                    <img src="naf.jpeg" alt="Nafees Ahmad - Programming workspace">
+                    <div class="glass-card exp-card">
+                        <span class="exp-num">3+</span>
+                        <span class="exp-text">Years of<br>Experience</span>
+                    </div>
+                </div>
+                <div class="about-text reveal fade-left">
+                    <h3>Professional Web Developer</h3>
+                    <p>I am Nafees Ahmad a passionate Web Developer skilled in front-end and back-end development.
+                        Experienced in creating responsive websites, web applications, and UI/UX designs.</p>
+                    <p>Focused on writing clean code, optimizing performance, and delivering an exceptional user
+                        experience.</p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nafeesahmadd534@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Worldwide</span>
+                        </div>
+                    </div>
+                    <a href="Nafeescv.jpg" download class="btn btn-primary btn-icon">
+                        <span>Download CV</span> <i class="fas fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>My Skills</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.1s">
+                    <i class="fab fa-html5 skill-icon html-color"></i>
+                    <h3>HTML5 / CSS3</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.2s">
+                    <i class="fab fa-js skill-icon js-color"></i>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.3s">
+                    <i class="fab fa-react skill-icon react-color"></i>
+                    <h3>React.js / Next.js</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.4s">
+                    <i class="fab fa-node-js skill-icon node-color"></i>
+                    <h3>Node.js / Express</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.5s">
+                    <i class="fab fa-php skill-icon php-color"></i>
+                    <h3>PHP / MySQL</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.6s">
+                    <i class="fab fa-git-alt skill-icon git-color"></i>
+                    <h3>Git & GitHub</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.7s">
+                    <i class="fas fa-mobile-alt skill-icon responsive-color"></i>
+                    <h3>Responsive Design</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 98%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card reveal fade-up" style="transition-delay: 0.8s">
+                    <i class="fas fa-network-wired skill-icon api-color"></i>
+                    <h3>REST APIs</h3>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 88%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Services I Offer</h2>
+                <div class="line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal fade-up" style="transition-delay: 0.1s">
+                    <div class="service-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Frontend Development</h3>
+                    <p>Building responsive, interactive, and high-performance user interfaces using modern web
+                        technologies.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 0.2s">
+                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Backend Development</h3>
+                    <p>Creating robust and scalable server-side architectures, APIs, and database structures.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 0.3s">
+                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Full Stack Web Apps</h3>
+                    <p>End-to-end web application development combining frontend elegance with backend power.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 0.4s">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive, accessible, and visually stunning digital experiences for your users.</p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 0.5s">
+                    <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Website Optimization</h3>
+                    <p>Improving site speed, SEO, and overall performance to boost search rankings and user retention.
+                    </p>
+                </div>
+                <div class="service-card reveal fade-up" style="transition-delay: 0.6s">
+                    <div class="service-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>Bug Fixing & Maintenance</h3>
+                    <p>Troubleshooting issues, refactoring code, and providing ongoing support for web applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal fade-up">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="AI Caption Generator">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Caption Generator Website</h3>
+                        <p>An AI-powered tool that generates engaging social media captions based on user prompts. Built
+                            with React and OpenAI API.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>OpenAI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal fade-up" style="transition-delay: 0.1s">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="E-commerce Store">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Store</h3>
+                        <p>A full-stack e-commerce platform with product management, shopping cart, and secure Stripe
+                            payment integration.</p>
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal fade-up" style="transition-delay: 0.2s">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Personal Blog Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Blog Platform</h3>
+                        <p>A fast and SEO-friendly blog CMS featuring markdown support, user authentication, and dynamic
+                            routing.</p>
+                        <div class="project-tags">
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal fade-up" style="transition-delay: 0.3s">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Portfolio Template">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Website Template</h3>
+                        <p>A customizable, premium developer portfolio template featuring dark mode and glassmorphism
+                            design.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Vanilla JS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card reveal fade-up" style="transition-delay: 0.4s">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Chat Application">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-primary">Live Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="btn btn-sm btn-outline">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Real-time Chat Application</h3>
+                        <p>A real-time messaging app with instant delivery, active status indicators, and separate chat
+                            rooms.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Socket.io</span>
+                            <span>Express</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Client Testimonials</h2>
+                <div class="line"></div>
+            </div>
+            <div class="testimonial-slider reveal fade-up">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Nafees delivered my website on time with excellent quality. His
+                            attention to detail and responsiveness throughout the project were outstanding."</p>
+                        <div class="client-info">
+                            <div class="client-avatar">A</div>
+                            <div>
+                                <h4>Client A</h4>
+                                <span>Startup Founder</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Very professional and skilled developer. He understood exactly what
+                            we needed and implemented it flawlessly. Highly recommended!"</p>
+                        <div class="client-info">
+                            <div class="client-avatar">B</div>
+                            <div>
+                                <h4>Client B</h4>
+                                <span>Marketing Director</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Great communication and an impressive technical skill set. The web
+                            app performs exceptionally well under load."</p>
+                        <div class="client-info">
+                            <div class="client-avatar">C</div>
+                            <div>
+                                <h4>Client C</h4>
+                                <span>Tech Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Get In Touch</h2>
+                <div class="line"></div>
+            </div>
+            <div class="contact-container reveal fade-up">
+                <div class="contact-info">
+                    <h3>Let's Work Together!</h3>
+                    <p>Have a project in mind or looking for a developer? Feel free to reach out. I'm always open to
+                        discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+
+                    <div class="contact-methods">
+                        <a href="mailto:nafeesahmadd534@gmail.com" class="method-card">
+                            <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="method-details">
+                                <h4>Email</h4>
+                                <span>nafeesahmadd534@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/923434662167" target="_blank" class="method-card">
+                            <div class="method-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="method-details">
+                                <h4>WhatsApp</h4>
+                                <span>0343 4662167</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-links-lg">
+                        <a href="https://github.com/nafeesCodes" class="social-icon" aria-label="GitHub"
+                            target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/nafees-ahmad-b027492a9" class="social-icon"
+                            aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/nafees.ahmad.621504" class="social-icon" aria-label="Facebook"
+                            target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can I help you?"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-code">&lt;</span>Nafees<span class="logo-code">/&gt;</span>
+                </a>
+                <p>Building modern, scalable, and user-friendly web applications.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="https://github.com/nafeesCodes" aria-label="GitHub" target="_blank"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nafees-ahmad-b027492a9" aria-label="LinkedIn"
+                        target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/nafees.ahmad.621504" aria-label="Facebook" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nafees Ahmad. All Rights Reserved.</p>
+            <p class="built-with">Built with <i class="fas fa-heart"></i> by Nafees Ahmad</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
